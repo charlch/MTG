@@ -17,13 +17,13 @@ creatures = {
             C('Teyo, Diamondblade Mage','teyo-diamondblade-mage.jpg','{3}{B}','Flash 3/1; gives deathtouch'),
             C('Titanbones, Towering Heart','titanbones-towering-heart.jpg','{3}{G}','Grows whenever you gain life')],
  '5 mana': [C('Hungering Puppetbeast','hungering-puppetbeast.jpg','{3}{G}{G}','5/5 that makes a Heartwood token'),
-            C('Wrecking Gecko','wrecking-gecko.jpg','{4}{G}','5/5 with ward; can fetch a basic land'),
+            C('Wrecking Gecko','wrecking-gecko.jpg','{4}{G}','5/5 with ward 2; {6}{G}{G}: +4/+4 and trample'),
             C('Hapatra, the Desert Fang','hapatra-the-desert-fang.jpg','{2}{B}{B}{G}','Shrinks an opposing creature')],
  '6+ mana': [C('Apex Witchstalker','apex-witchstalker.jpg','{4}{B}{B}','6/4 menace; gains life; can fetch a basic land'),
              C('Ruric Thar, Magecrusher','ruric-thar-magecrusher.jpg','{5}{G}{G}','7/7 reach, vigilance, trample')],
 }
 spells = {
- 'Removal': [C('Silence the Echo','silence-the-echo.jpg','{1}{B}','Destroy a creature or planeswalker'),
+ 'Removal': [C('Silence the Echo','silence-the-echo.jpg','{1}{B}','Destroy a creature or planeswalker; also sacrifice a creature or planeswalker, or pay {3} more'),
              C('Compel Brutality','compel-brutality.jpg','{1}{G}','Your creature deals damage to theirs'),
              C('Extended Absence','extended-absence-foil.jpg','{3}{B}','Exile a creature (foil copy)'),
              C('Extended Absence','extended-absence-non-foil.jpg','{3}{B}','Exile a creature (non-foil copy)')],
@@ -93,7 +93,7 @@ wu_side = {
 }
 NOTE_WU = ('Undulating Witness can fetch a basic land. If your opponents have lots of green or blue creatures, '
            'bring in Refute Destiny. Samut, Tyrant of Naktamun and Emergency Phytomedic are the next cuts to consider.')
-NOTE_BG = ('Apex Witchstalker and Wrecking Gecko can fetch a basic land, which helps if the mana goes wrong. '
+NOTE_BG = ('Apex Witchstalker can fetch a basic land with basic landcycling ({2}), which helps if the mana goes wrong.'
         'For a more consistent version, play 11 Forest and 6 Swamp and swap Hapatra and Apex Witchstalker '
         'for Loot, the Anomaly and Stingerquill Voxmancer.')
 LANDS_WR = [land_tile('dedicated-commons.jpg', 'Dedicated Commons', 'Red/white land; enters tapped unless you control a planeswalker'),
@@ -138,11 +138,55 @@ wr_side = {
 NOTE_WR = ('This is the strongest 40 I can make from the cards left after the black-green deck, so it shares its white cards with the White-Blue Flyers deck: build one at a time. '
            'Pyre Rhymer needs two red sources and there are only 8, so cut it for Afterthought Sentry if the red does not show up. '
            'Bring in Refute Destiny against green or blue creatures. Dedicated Commons enters untapped once you have a Jace from Campus Crier or No Admittance.')
+bg2_creatures = {
+ '2 mana': [C('Carnivorous Cultivator','carnivorous-cultivator.jpg','{1}{G}','Deathtouch 2/3 that gets lands back'),
+            C('Marwyn, the Preserver','marwyn-the-preserver.jpg','{1}{G}','3/2 for two; can return lands'),
+            C('Sureshot Sower','sureshot-sower.jpg','{1}{G}','Reach, or discard to kill a flyer'),
+            C('Konstrari Improviser','konstrari-improviser.jpg','{1}{R/G}','Hybrid, so green pays for it; makes a Heartwood'),
+            C('Afterthought Sentry','afterthought-sentry.jpg','{2}','Colourless 2/2; pay {2} to give it flying, so it can block or attack over flyers')],
+ '3 mana': [C('Greenhouse Propagator','greenhouse-propagator.jpg','{2}{G}','Mana creature that gains life'),
+            C('Budding Insurgent','budding-insurgent.jpg','{2}{G}','3/3 vigilance; can destroy an artifact or enchantment'),
+            C('Theoretical Necromancer','theoretical-necromancer.jpg','{2}{B}','4/1; later returns a creature from the graveyard'),
+            C('Loot, the Anomaly','loot-the-anomaly.jpg','{2}{B}','Printed -2/4; plays as a sturdy 2/4')],
+ '4 mana': [C('Rampart Hunter','rampart-hunter.jpg','{3}{B}','Deathtouch 3/3 with a combat trick'),
+            C('Teyo, Diamondblade Mage','teyo-diamondblade-mage.jpg','{3}{B}','Flash 3/1; gives deathtouch'),
+            C('Titanbones, Towering Heart','titanbones-towering-heart.jpg','{3}{G}','Grows whenever you gain life')],
+ '5 mana': [C('Hungering Puppetbeast','hungering-puppetbeast.jpg','{3}{G}{G}','5/5 that makes a Heartwood token'),
+            C('Wrecking Gecko','wrecking-gecko.jpg','{4}{G}','5/5 with ward 2; {6}{G}{G}: +4/+4 and trample')],
+ '6+ mana': [C('Apex Witchstalker','apex-witchstalker.jpg','{4}{B}{B}','6/4 menace; gains life; can fetch a basic land'),
+             C('Ruric Thar, Magecrusher','ruric-thar-magecrusher.jpg','{5}{G}{G}','7/7 reach, vigilance, trample')],
+}
+bg2_spells = {
+ 'Removal': [C('Silence the Echo','silence-the-echo.jpg','{1}{B}','Destroy a creature or planeswalker; also sacrifice a creature or planeswalker, or pay {3} more'),
+             C('Compel Brutality','compel-brutality.jpg','{1}{G}','Your creature deals damage to theirs'),
+             C('Extended Absence','extended-absence-foil.jpg','{3}{B}','Exile a creature (foil copy)'),
+             C('Extended Absence','extended-absence-non-foil.jpg','{3}{B}','Exile a creature (non-foil copy)')],
+ 'Value': [C('Bestial Incursion','bestial-incursion.jpg','{3}{G}','4/4 trampler, with flashback'),
+           C('Murmuring Volume','murmuring-volume.jpg','{3}','Taps for any colour, so it fixes black and ramps you; {2}, tap, discard a card: draw a card'),
+           C('Cast Away Doubt','cast-away-doubt.jpg','{2}{B}','Draw two cards; 2 damage to each player, which your lifegain absorbs')],
+}
+bg2_side = {
+ 'Sideboard': [C('Emergency Phytomedic','emergency-phytomedic.jpg','{G/W}','Bring in against fast decks, for a cheap early play that gains 1 life. Swap for Afterthought Sentry.'),
+               C('Restore with Empathy','restore-with-empathy.jpg','{2}{G}','Bring in against removal-heavy decks in long games, to rebuy your best permanent and gain 4 life. Swap for Cast Away Doubt.'),
+               C('Hapatra, the Desert Fang','hapatra-the-desert-fang.jpg','{2}{B}{B}{G}','Bring in against decks built around one big creature, in longer games when a high-cost card is in your graveyard (the counters equal its mana value). It needs two black, so it is harder to cast. Swap for Loot, the Anomaly.'),
+               C('Solve for Disappointment','solve-for-disappointment.jpg','{1}{B}','Bring in against slow decks, or ones built around a bomb or planeswalker, to take it out of their hand. Swap for Marwyn, the Preserver.'),
+               C('Puppet Crafting','puppet-crafting.jpg','{1}{G}','Bring in against slow decks that let you set up a Heartwood token (from Konstrari Improviser or Hungering Puppetbeast) to turn into a 5/5. Swap for Budding Insurgent.'),
+               C('Yargle, Glutton of Urborg','yargle-glutton-of-urborg.jpg','{4}{B}','Bring in against decks with little removal and few 3-power creatures, where a 9/3 for five dominates. Swap for Greenhouse Propagator.')],
+ 'Also considered': [C('Tinybones, Pocket Nuisance','tinybones-pocket-nuisance.jpg','{2}{B}','Makes the opponent discard, but it is only a 2/1 for three'),
+                     C('Stingerquill Voxmancer','stingerquill-voxmancer.jpg','{R/B}','Hybrid one-drop that pings the opponent'),
+                     C('Eye of Jace','eye-of-jace.jpg','{1}','Colourless; needs a full graveyard')],
+}
+NOTE_BG2 = ('Murmuring Volume taps for any colour, so it is an extra black source and gets you to five mana a turn early. '
+            'Apex Witchstalker can fetch a Swamp with basic landcycling ({2}) if black is missing. '
+            'With Hapatra out, Apex is the only card needing two black. If black still stalls, try 9 Forest and 8 Swamp, but green then gets less reliable. '
+            'This deck uses Afterthought Sentry, which is also in the White-Red sideboard, so build one of them at a time.')
 DECKS = [
  dict(id='black-green', title='Black-Green', data=(creatures, spells, side), file='black-green.dck', lands=LANDS_BG, note=NOTE_BG,
       intro='A 40-card deck built from my Reality Fracture cards. Green carries the early game and the big finishers. Black adds removal and graveyard value. Tap any card to see it full size.'),
  dict(id='eddy', title='Eddy', data=make_eddy(), file='eddy.dck', lands=LANDS_BG, note=NOTE_BG,
       intro='The same deck with one swap: Yargle, Glutton of Urborg comes in for Greenhouse Propagator. That trades a mana creature for a big 9/3 body. Tap any card to see it full size.'),
+ dict(id='black-green-2', title='Black-Green v2', data=(bg2_creatures, bg2_spells, bg2_side), file='black-green-2.dck', lands=LANDS_BG, note=NOTE_BG2,
+      intro='The Black-Green deck with four swaps. Four cards come out (Hapatra, Restore with Empathy, Emergency Phytomedic and Tinybones) and four come in: Murmuring Volume, Cast Away Doubt, Afterthought Sentry and Loot, the Anomaly. That fixes the black mana, adds card draw and gives you a blocker that can fly. Tap any card to see it full size.'),
  dict(id='white-blue', title='White-Blue Flyers', data=(wu_creatures, wu_spells, wu_side), file='white-blue-flyers.dck', lands=LANDS_WU, note=NOTE_WU,
       intro='A different deck from the same cards: ten flyers and a surveil theme. Saheeli turns every surveil into a Thopter, and Way of the Mind Sculptor and Campus Crier make Jace planeswalkers that surveil and draw. It has less removal than the black-green decks, so it wins by evasion and card quality. Tap any card to see it full size.'),
  dict(id='white-red', title='White-Red', data=(wr_creatures, wr_spells, wr_side), file='white-red.dck', lands=LANDS_WR, note=NOTE_WR,
