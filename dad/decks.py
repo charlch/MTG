@@ -180,6 +180,49 @@ NOTE_BG2 = ('Murmuring Volume taps for any colour, so it is an extra black sourc
             'Apex Witchstalker can fetch a Swamp with basic landcycling ({2}) if black is missing. '
             'With Hapatra out, Apex is the only card needing two black. If black still stalls, try 9 Forest and 8 Swamp, but green then gets less reliable. '
             'This deck uses Afterthought Sentry, which is also in the White-Red sideboard, so build one of them at a time.')
+bg3_creatures = {
+ '2 mana': [C('Carnivorous Cultivator','carnivorous-cultivator.jpg','{1}{G}','Deathtouch 2/3 that gets lands back'),
+            C('Marwyn, the Preserver','marwyn-the-preserver.jpg','{1}{G}','3/2 for two; can return lands'),
+            C('Sureshot Sower','sureshot-sower.jpg','{1}{G}','Reach, or discard to kill a flyer'),
+            C('Yoshimaru, Scrappy Stray','yoshimaru-scrappy-stray.jpg','{1}{G}','New. 1/1 for two; when it enters, another creature of yours fights one of theirs (removal on a body)')],
+ '3 mana': [C('Greenhouse Propagator','greenhouse-propagator.jpg','{2}{G}','Mana creature that gains life'),
+            C('Budding Insurgent','budding-insurgent.jpg','{2}{G}','3/3 vigilance; can destroy an artifact or enchantment'),
+            C('Theoretical Necromancer','theoretical-necromancer.jpg','{2}{B}','4/1; later returns a creature from the graveyard')],
+ '4 mana': [C('Rampart Hunter','rampart-hunter.jpg','{3}{B}','Deathtouch 3/3 with a combat trick'),
+            C('Teyo, Diamondblade Mage','teyo-diamondblade-mage.jpg','{3}{B}','Flash 3/1; gives deathtouch'),
+            C('Titanbones, Towering Heart','titanbones-towering-heart.jpg','{3}{G}','Grows whenever you gain life'),
+            C('Jiang Yanggu, Never Alone','jiang-yanggu-never-alone.jpg','{3}{G}','New. 2/2 that makes Mowu, a legendary 3/3 Dog token, and untaps your tokens each end step (Heartwood tokens too)')],
+ '5 mana': [C('Hungering Puppetbeast','hungering-puppetbeast.jpg','{3}{G}{G}','5/5 that makes a Heartwood token'),
+            C('Wrecking Gecko','wrecking-gecko.jpg','{4}{G}','5/5 with ward 2; {6}{G}{G}: +4/+4 and trample'),
+            C('Edgar, Moonlit Sovereign','edgar-moonlit-sovereign.jpg','{3}{G}{G}','New. Flash 4/4; gets two +1/+1 counters at your end step if you cast no spell that turn')],
+ '6+ mana': [C('Apex Witchstalker','apex-witchstalker.jpg','{4}{B}{B}','6/4 menace; gains life; can fetch a basic land'),
+             C('Ruric Thar, Magecrusher','ruric-thar-magecrusher.jpg','{5}{G}{G}','7/7 reach, vigilance, trample')],
+}
+bg3_spells = {
+ 'Removal': [C('Last Gasp','last-gasp.jpg','{1}{B}','New. Instant: target creature gets -3/-3 until end of turn'),
+             C('Silence the Echo','silence-the-echo.jpg','{1}{B}','Destroy a creature or planeswalker; also sacrifice a creature or planeswalker, or pay {3} more'),
+             C('Compel Brutality','compel-brutality.jpg','{1}{G}','Your creature deals damage to theirs'),
+             C('Extended Absence','extended-absence-foil.jpg','{3}{B}','Exile a creature (foil copy)'),
+             C('Extended Absence','extended-absence-non-foil.jpg','{3}{B}','Exile a creature (non-foil copy)')],
+ 'Value': [C('Bestial Incursion','bestial-incursion.jpg','{3}{G}','4/4 trampler, with flashback'),
+           C('Murmuring Volume','murmuring-volume.jpg','{3}','Taps for any colour, so it fixes black and ramps you; {2}, tap, discard a card: draw a card')],
+}
+bg3_side = {
+ 'Sideboard': [C('Konstrari Improviser','konstrari-improviser.jpg','{1}{R/G}','Bring in against fast decks, for another two-drop that makes a Heartwood. Swap for Sureshot Sower.'),
+               C('Cast Away Doubt','cast-away-doubt.jpg','{2}{B}','Bring in against slow decks when you are not racing, because it hurts you too (2 damage each). Swap for Murmuring Volume.'),
+               C('Restore with Empathy','restore-with-empathy.jpg','{2}{G}','Bring in against removal-heavy decks in long games, to rebuy your best permanent and gain 4 life. Swap for Bestial Incursion.'),
+               C('Hapatra, the Desert Fang','hapatra-the-desert-fang.jpg','{2}{B}{B}{G}','Bring in against decks built around one big creature, in longer games when a high-cost card is in your graveyard. It needs two black, so it is harder to cast. Swap for Theoretical Necromancer.'),
+               C('Solve for Disappointment','solve-for-disappointment.jpg','{1}{B}','Bring in against slow decks, or ones built around a bomb or planeswalker, to take it out of their hand. Swap for Marwyn, the Preserver.'),
+               C('Puppet Crafting','puppet-crafting.jpg','{1}{G}','Bring in against slow decks that let you set up a Heartwood token (from Hungering Puppetbeast or Konstrari Improviser) to turn into a 5/5. Swap for Budding Insurgent.'),
+               C('Yargle, Glutton of Urborg','yargle-glutton-of-urborg.jpg','{4}{B}','Bring in against decks with little removal and few 3-power creatures, where a 9/3 for five dominates. Swap for Greenhouse Propagator.')],
+ 'Also considered': [C('Loot, the Anomaly','loot-the-anomaly.jpg','{2}{B}','Printed -2/4; plays as a sturdy 2/4, but is the weakest three-drop'),
+                     C('Emergency Phytomedic','emergency-phytomedic.jpg','{G/W}','Cheap early play that gains 1 life'),
+                     C('Afterthought Sentry','afterthought-sentry.jpg','{2}','Colourless 2/2; pay {2} to give it flying')],
+}
+NOTE_BG3 = ('The four new cards all fit black-green. Last Gasp is cheap instant removal, Yoshimaru turns any creature into a removal spell, and Jiang Yanggu and Edgar add a 5-power four-drop and a flash 4/4 that grows. '
+            'To make room, Konstrari Improviser, Afterthought Sentry, Loot, the Anomaly and Cast Away Doubt come out. Fight and Compel Brutality work best with deathtouch creatures (Cultivator, Rampart Hunter, Teyo). '
+            'Apex Witchstalker can fetch a Swamp with basic landcycling ({2}) if black is missing. Unlike v2, this deck no longer uses Afterthought Sentry, so it does not clash with the White-Red sideboard. '
+            'If black stalls, try 9 Forest and 8 Swamp, though green then gets less reliable.')
 DECKS = [
  dict(id='black-green', title='Black-Green', data=(creatures, spells, side), file='black-green.dck', lands=LANDS_BG, note=NOTE_BG,
       intro='A 40-card deck built from my Reality Fracture cards. Green carries the early game and the big finishers. Black adds removal and graveyard value. Tap any card to see it full size.'),
@@ -187,6 +230,8 @@ DECKS = [
       intro='The same deck with one swap: Yargle, Glutton of Urborg comes in for Greenhouse Propagator. That trades a mana creature for a big 9/3 body. Tap any card to see it full size.'),
  dict(id='black-green-2', title='Black-Green v2', data=(bg2_creatures, bg2_spells, bg2_side), file='black-green-2.dck', lands=LANDS_BG, note=NOTE_BG2,
       intro='The Black-Green deck with four swaps. Four cards come out (Hapatra, Restore with Empathy, Emergency Phytomedic and Tinybones) and four come in: Murmuring Volume, Cast Away Doubt, Afterthought Sentry and Loot, the Anomaly. That fixes the black mana, adds card draw and gives you a blocker that can fly. Tap any card to see it full size.'),
+ dict(id='black-green-3', title='Black-Green v3', data=(bg3_creatures, bg3_spells, bg3_side), file='black-green-3.dck', lands=LANDS_BG, note=NOTE_BG3,
+      intro='The best deck from my whole collection now that the four new cards are in. It is Black-Green v2 with four swaps: Last Gasp, Yoshimaru, Jiang Yanggu and Edgar come in; Konstrari Improviser, Afterthought Sentry, Loot, the Anomaly and Cast Away Doubt go out. Tap any card to see it full size.'),
  dict(id='white-blue', title='White-Blue Flyers', data=(wu_creatures, wu_spells, wu_side), file='white-blue-flyers.dck', lands=LANDS_WU, note=NOTE_WU,
       intro='A different deck from the same cards: ten flyers and a surveil theme. Saheeli turns every surveil into a Thopter, and Way of the Mind Sculptor and Campus Crier make Jace planeswalkers that surveil and draw. It has less removal than the black-green decks, so it wins by evasion and card quality. Tap any card to see it full size.'),
  dict(id='white-red', title='White-Red', data=(wr_creatures, wr_spells, wr_side), file='white-red.dck', lands=LANDS_WR, note=NOTE_WR,

@@ -2,11 +2,13 @@
 
 Photos of my FRA cards, one image per card, plus the original photos they were cut from.
 
-- `cards/` has one image per card (84 cards). Foil and non-foil copies are marked in the file name.
+- `cards/` has one image per card (88 cards). Foil and non-foil copies are marked in the file name.
 - `tokens-and-extras/` has the tokens, the emblem and the counter sticker sheet.
-- `photos/` has the 23 original photos, in the order they were taken (`photo-01.jpg` to `photo-23.jpg`).
+- `photos/` has the 24 original photos, in the order they were taken (`photo-01.jpg` to `photo-24.jpg`).
 
 The card details are in the Google Sheet "MTG card list - FRA collection".
+
+The four newest cards (Last Gasp, Jiang Yanggu, Yoshimaru, Edgar) were added on 2026-11-27 from a screenshot of a results list (`photo-24.jpg`), so their images in `cards/` are placeholders until the real cards are photographed.
 
 ## Index
 
@@ -102,3 +104,7 @@ The card details are in the Google Sheet "MTG card list - FRA collection".
 | Dedicated Commons | [cards/dedicated-commons.jpg](cards/dedicated-commons.jpg) | photo-22.jpg |
 | Counter sticker sheet | [tokens-and-extras/counter-sticker-sheet.jpg](tokens-and-extras/counter-sticker-sheet.jpg) | photo-23.jpg |
 | Forest (foil, full-art) | [cards/forest-foil-full-art.jpg](cards/forest-foil-full-art.jpg) | photo-23.jpg |
+| Last Gasp | [cards/last-gasp.jpg](cards/last-gasp.jpg) | photo-24.jpg |
+| Jiang Yanggu, Never Alone | [cards/jiang-yanggu-never-alone.jpg](cards/jiang-yanggu-never-alone.jpg) | photo-24.jpg |
+| Yoshimaru, Scrappy Stray | [cards/yoshimaru-scrappy-stray.jpg](cards/yoshimaru-scrappy-stray.jpg) | photo-24.jpg |
+| Edgar, Moonlit Sovereign | [cards/edgar-moonlit-sovereign.jpg](cards/edgar-moonlit-sovereign.jpg) | photo-24.jpg |
