@@ -252,9 +252,65 @@ NOTE_BG4 = ('Compared with v3 there are two swaps: Vinelasher Adept comes in for
             'Teyo and the second Rampart Hunter stay in the sideboard because another four-drop would crowd a curve that is already heavy there. '
             'Red-White got much deeper with the new cards, but it has less removal and smaller creatures, so this stays the best deck.')
 
+
+# Black-Green v5: built from the whole 136-card collection, with the mana and curve checked by simulation.
+bg5_creatures = {
+ '2 mana': [C('Carnivorous Cultivator','carnivorous-cultivator.jpg','{1}{G}','Deathtouch 2/3 that gets lands back'),
+            C('Marwyn, the Preserver','marwyn-the-preserver.jpg','{1}{G}','3/2 for two; makes your lands hexproof'),
+            C('Sureshot Sower','sureshot-sower.jpg','{1}{G}','Reach, or discard to kill a flyer'),
+            C('Yoshimaru, Scrappy Stray','yoshimaru-scrappy-stray.jpg','{1}{G}','1/1 for two; when it enters, another creature of yours fights one of theirs (removal on a body)')],
+ '3 mana': [C('Budding Insurgent','budding-insurgent.jpg','{2}{G}','3/3 vigilance; can destroy an artifact or enchantment'),
+            C('Greenhouse Propagator','greenhouse-propagator.jpg','{2}{G}','Mana creature that gains life'),
+            C('Loot, the Anomaly','loot-the-anomaly.jpg','{2}{B}','Printed -2/4 but it deals combat damage as a positive 2, so it is a sturdy 2/4 early blocker')],
+ '4 mana': [C('Rampart Hunter','rampart-hunter.jpg','{3}{B}','Deathtouch 3/3 with a combat trick'),
+            C('Rampart Hunter','rampart-hunter-copy-2.jpg','{3}{B}','Second copy: deathtouch 3/3 with a combat trick'),
+            C('Titanbones, Towering Heart','titanbones-towering-heart.jpg','{3}{G}','4/3 reach; grows whenever you gain life'),
+            C('Jiang Yanggu, Never Alone','jiang-yanggu-never-alone.jpg','{3}{G}','2/2 that makes Mowu, a legendary 3/3 Dog token, and untaps your tokens each end step')],
+ '5 mana': [C('Hungering Puppetbeast','hungering-puppetbeast.jpg','{3}{G}{G}','5/5 that makes a Heartwood token'),
+            C('Wrecking Gecko','wrecking-gecko.jpg','{4}{G}','5/5 with ward 2; {6}{G}{G}: +4/+4 and trample'),
+            C('Edgar, Moonlit Sovereign','edgar-moonlit-sovereign.jpg','{3}{G}{G}','Flash 4/4; gets two +1/+1 counters at your end step if you cast no spell that turn')],
+ '6+ mana': [C('Apex Witchstalker','apex-witchstalker.jpg','{4}{B}{B}','6/4 menace; gains life; can fetch a basic land'),
+             C('Vinelasher Adept','vinelasher-adept-foil.jpg','{4}{G}{G}','Reach; puts three +1/+1 counters on a creature (itself makes a 5/7). Or cycle it for {2} to fetch any basic land'),
+             C('Ruric Thar, Magecrusher','ruric-thar-magecrusher.jpg','{5}{G}{G}','7/7 reach, vigilance, trample; hexproof until it deals combat damage')],
+}
+bg5_spells = {
+ 'Removal': [C('Last Gasp','last-gasp.jpg','{1}{B}','Instant: target creature gets -3/-3 until end of turn'),
+             C('Compel Brutality','compel-brutality.jpg','{1}{G}','Your creature deals damage to theirs'),
+             C('Extended Absence','extended-absence-foil.jpg','{3}{B}','Exile a creature or planeswalker (foil copy)'),
+             C('Extended Absence','extended-absence-non-foil.jpg','{3}{B}','Exile a creature or planeswalker (non-foil copy)')],
+ 'Value': [C('Murmuring Volume','murmuring-volume.jpg','{3}','Taps for any colour, so it fixes black and gets you to five mana a turn early; {2}, tap, discard a card: draw a card'),
+           C('Bestial Incursion','bestial-incursion.jpg','{3}{G}','4/4 trampler, with flashback for a second one')],
+}
+bg5_side = {
+ 'Sideboard': [C('Silence the Echo','silence-the-echo.jpg','{1}{B}','Bring in against decks built around one big creature or a planeswalker. It really costs five mana unless you sacrifice a creature. Swap for Loot, the Anomaly.'),
+               C('Traxos, Scourge Eternal','traxos-scourge-eternal-foil.jpg','{4}','Colourless 5/4 trampler that only untaps when you cast a creature or artifact spell. Bring in against decks with no flyers to attack hard. Swap for Titanbones, Towering Heart.'),
+               C('Yargle, Glutton of Urborg','yargle-glutton-of-urborg.jpg','{4}{B}','Bring in against decks with little removal and few 3-power creatures, where a 9/3 for five dominates. Swap for Greenhouse Propagator.'),
+               C('Konstrari Improviser','konstrari-improviser.jpg','{1}{R/G}','Bring in against fast decks without flyers, for another two-drop that later makes a Heartwood. Swap for Sureshot Sower.'),
+               C('Restore with Empathy','restore-with-empathy.jpg','{2}{G}','Bring in against removal-heavy decks in long games, to rebuy your best permanent and gain 4 life. Swap for Bestial Incursion.'),
+               C('Solve for Disappointment','solve-for-disappointment.jpg','{1}{B}','Bring in against slow decks, or ones built around a bomb, to take it out of their hand. Swap for Marwyn, the Preserver.'),
+               C('Hapatra, the Desert Fang','hapatra-the-desert-fang.jpg','{2}{B}{B}{G}','Bring in against one big creature in a long game, when a high-cost card is in your graveyard. It needs two black. Swap for Loot, the Anomaly.'),
+               C('Puppet Crafting','puppet-crafting.jpg','{1}{G}','Bring in against slow decks once you have an artifact to turn into a 5/5 (a Heartwood from Hungering Puppetbeast, or Murmuring Volume). Swap for Marwyn, the Preserver.'),
+               C('Cast Away Doubt','cast-away-doubt.jpg','{2}{B}','Bring in against slow decks when you are not racing, because it hurts you too (2 damage each). Swap for Murmuring Volume.')],
+ 'Also considered': [C('Theoretical Necromancer','theoretical-necromancer.jpg','{2}{B}','4/1 for three; dies to any blocker, so it was cut from v4'),
+                     C('Inspired Tethermage','inspired-tethermage.jpg','{2}{G}','A plain 3/2 here, because its counters need a planeswalker; cut from v4'),
+                     C('Teyo, Diamondblade Mage','teyo-diamondblade-mage.jpg','{3}{B}','Flash 3/1 that gives deathtouch, but the four slot is already full'),
+                     C('Karn, Gilded Guardian','karn-gilded-guardian.jpg','{2/W}{2/U}{2/B}{2/R}{2/G}','Costs eight with only two colours, so too expensive')],
+}
+LANDS_BG5 = LANDS_BG
+NOTE_BG5 = ('Changes from v4: Theoretical Necromancer, Inspired Tethermage and Silence the Echo come out; the second Rampart Hunter, Murmuring Volume and Loot, the Anomaly come in; lands go from 9 Forest and 8 Swamp to 10 and 7. '
+            'Why: 15 of the 23 cards are green and only 7 are black (green has all four two-drops and four cards needing two green), so green needs the extra Forest: the chance of a Forest by turn two goes from 90% to 92%, and a Swamp by turn four dips from 92% to 89%, which is enough for black cards that mostly cost four or more. '
+            'The two cut three-drops were the weakest cards (a 4/1 and a vanilla 3/2), and Silence the Echo costs five mana in practice. '
+            'Murmuring Volume taps for any colour, which fixes black and gets you to five mana a turn early; in a simulation of the first seven turns it spent about 0.2 more mana a turn than v4 from turn four on. '
+            'The second Rampart Hunter gives three deathtouch bodies with Cultivator, which makes Compel Brutality and Yoshimaru kill anything. '
+            'Apex Witchstalker and Vinelasher Adept can both cycle for {2} to fetch any basic land, so the deck copes with both a slow start and flooding. '
+            'The curve is 6 cards at two mana, 4 at three, 7 at four, 3 at five and 3 at six or more, with 17 creatures and 6 spells. '
+            'Removal is Last Gasp, two Extended Absence, Compel Brutality and Yoshimaru, plus the Hunters\' deathtouch trick. If an opponent has a bomb you cannot exile, bring in Silence the Echo.')
+
 DECKS = [
+ dict(id='black-green-5', title='Black-Green v5', data=(bg5_creatures, bg5_spells, bg5_side), file='black-green-5.dck', lands=LANDS_BG5, note=NOTE_BG5,
+      intro='The best deck from my whole collection, now 136 cards. It is Black-Green v4 with three swaps (the second Rampart Hunter, Murmuring Volume and Loot, the Anomaly in; Theoretical Necromancer, Inspired Tethermage and Silence the Echo out) and 10 Forest and 7 Swamp to match how green the deck is. Tap any card to see it full size.'),
  dict(id='black-green-4', title='Black-Green v4', data=(bg4_creatures, bg4_spells, bg4_side), file='black-green-4.dck', lands=LANDS_BG4, note=NOTE_BG4,
-      intro='The best deck from my whole collection, now 136 cards. It is Black-Green v3 with two swaps, Vinelasher Adept for Murmuring Volume and Inspired Tethermage for Teyo, and 9 Forest and 8 Swamp. It has the most removal, the biggest creatures and two ways to fetch a basic land. Tap any card to see it full size.'),
+      intro='The best deck before v5. It is Black-Green v3 with two swaps, Vinelasher Adept for Murmuring Volume and Inspired Tethermage for Teyo, and 9 Forest and 8 Swamp. It has the most removal, the biggest creatures and two ways to fetch a basic land. Tap any card to see it full size.'),
  dict(id='black-green', title='Black-Green', data=(creatures, spells, side), file='black-green.dck', lands=LANDS_BG, note=NOTE_BG,
       intro='A 40-card deck built from my Reality Fracture cards. Green carries the early game and the big finishers. Black adds removal and graveyard value. Tap any card to see it full size.'),
  dict(id='eddy', title='Eddy', data=make_eddy(), file='eddy.dck', lands=LANDS_BG, note=NOTE_BG,
