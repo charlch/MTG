@@ -2,9 +2,9 @@
 
 Photos of my FRA cards, one image per card, plus the original photos they were cut from.
 
-- `cards/` has one image per card (88 cards). Foil and non-foil copies are marked in the file name.
+- `cards/` has one image per card (102 cards). Foil and non-foil copies are marked in the file name.
 - `tokens-and-extras/` has the tokens, the emblem and the counter sticker sheet.
-- `photos/` has the 24 original photos, in the order they were taken (`photo-01.jpg` to `photo-24.jpg`).
+- `photos/` has the 28 original photos, in the order they were taken (`photo-01.jpg` to `photo-28.jpg`).
 
 The card details are in the Google Sheet "MTG card list - FRA collection".
 
@@ -22,7 +22,7 @@ The four newest cards (Last Gasp, Jiang Yanggu, Yoshimaru, Edgar) were added on 
 | Craftwork Crusher | [cards/craftwork-crusher.jpg](cards/craftwork-crusher.jpg) | photo-02.jpg |
 | Emergency Phytomedic | [cards/emergency-phytomedic.jpg](cards/emergency-phytomedic.jpg) | photo-02.jpg |
 | Stingerquill Voxmancer | [cards/stingerquill-voxmancer.jpg](cards/stingerquill-voxmancer.jpg) | photo-02.jpg |
-| Charge the Sanctum | [cards/charge-the-sanctum.jpg](cards/charge-the-sanctum.jpg) | photo-03.jpg |
+| Charge the Sanctum (non-foil) | [cards/charge-the-sanctum-non-foil.jpg](cards/charge-the-sanctum-non-foil.jpg) | photo-03.jpg |
 | Tam's Resistance | [cards/tams-resistance.jpg](cards/tams-resistance.jpg) | photo-03.jpg |
 | Konstrari Improviser | [cards/konstrari-improviser.jpg](cards/konstrari-improviser.jpg) | photo-03.jpg |
 | Twinned Vision | [cards/twinned-vision.jpg](cards/twinned-vision.jpg) | photo-03.jpg |
@@ -58,8 +58,8 @@ The four newest cards (Last Gasp, Jiang Yanggu, Yoshimaru, Edgar) were added on 
 | Way of the Mind Sculptor | [cards/way-of-the-mind-sculptor.jpg](cards/way-of-the-mind-sculptor.jpg) | photo-11.jpg |
 | Marwyn, the Preserver | [cards/marwyn-the-preserver.jpg](cards/marwyn-the-preserver.jpg) | photo-11.jpg |
 | Undulating Witness | [cards/undulating-witness.jpg](cards/undulating-witness.jpg) | photo-11.jpg |
-| Semester Foreseer | [cards/semester-foreseer.jpg](cards/semester-foreseer.jpg) | photo-12.jpg |
-| Divining Duelist | [cards/divining-duelist.jpg](cards/divining-duelist.jpg) | photo-12.jpg |
+| Semester Foreseer (non-foil) | [cards/semester-foreseer-non-foil.jpg](cards/semester-foreseer-non-foil.jpg) | photo-12.jpg |
+| Divining Duelist (non-foil) | [cards/divining-duelist-non-foil.jpg](cards/divining-duelist-non-foil.jpg) | photo-12.jpg |
 | Unsummon | [cards/unsummon.jpg](cards/unsummon.jpg) | photo-12.jpg |
 | Sphinx's Approach | [cards/sphinxs-approach.jpg](cards/sphinxs-approach.jpg) | photo-12.jpg |
 | Samut, Tyrant of Naktamun | [cards/samut-tyrant-of-naktamun.jpg](cards/samut-tyrant-of-naktamun.jpg) | photo-13.jpg |
@@ -108,3 +108,17 @@ The four newest cards (Last Gasp, Jiang Yanggu, Yoshimaru, Edgar) were added on 
 | Jiang Yanggu, Never Alone | [cards/jiang-yanggu-never-alone.jpg](cards/jiang-yanggu-never-alone.jpg) | photo-24.jpg |
 | Yoshimaru, Scrappy Stray | [cards/yoshimaru-scrappy-stray.jpg](cards/yoshimaru-scrappy-stray.jpg) | photo-24.jpg |
 | Edgar, Moonlit Sovereign | [cards/edgar-moonlit-sovereign.jpg](cards/edgar-moonlit-sovereign.jpg) | photo-24.jpg |
+| Meticulous Commons (foil) | [cards/meticulous-commons-foil.jpg](cards/meticulous-commons-foil.jpg) | photo-25.jpg |
+| Traxos, Scourge Eternal (foil) | [cards/traxos-scourge-eternal-foil.jpg](cards/traxos-scourge-eternal-foil.jpg) | photo-25.jpg |
+| Living Library (foil) | [cards/living-library-foil.jpg](cards/living-library-foil.jpg) | photo-25.jpg |
+| Skilled Battlecarver (foil) | [cards/skilled-battlecarver-foil.jpg](cards/skilled-battlecarver-foil.jpg) | photo-25.jpg |
+| Vinelasher Adept (foil) | [cards/vinelasher-adept-foil.jpg](cards/vinelasher-adept-foil.jpg) | photo-26.jpg |
+| Semester Foreseer (foil) | [cards/semester-foreseer-foil.jpg](cards/semester-foreseer-foil.jpg) | photo-26.jpg |
+| Flourishing Grapple (foil) | [cards/flourishing-grapple-foil.jpg](cards/flourishing-grapple-foil.jpg) | photo-26.jpg |
+| Entrust the Spark (foil) | [cards/entrust-the-spark-foil.jpg](cards/entrust-the-spark-foil.jpg) | photo-26.jpg |
+| Way of the Mentor (foil) | [cards/way-of-the-mentor-foil.jpg](cards/way-of-the-mentor-foil.jpg) | photo-27.jpg |
+| Cryotheory Adept (foil) | [cards/cryotheory-adept-foil.jpg](cards/cryotheory-adept-foil.jpg) | photo-27.jpg |
+| Academic Ascent (foil) | [cards/academic-ascent-foil.jpg](cards/academic-ascent-foil.jpg) | photo-27.jpg |
+| Divining Duelist (foil) | [cards/divining-duelist-foil.jpg](cards/divining-duelist-foil.jpg) | photo-27.jpg |
+| Charge the Sanctum (foil) | [cards/charge-the-sanctum-foil.jpg](cards/charge-the-sanctum-foil.jpg) | photo-28.jpg |
+| Edgar, Ancient Bloodlord (foil) | [cards/edgar-ancient-bloodlord-foil.jpg](cards/edgar-ancient-bloodlord-foil.jpg) | photo-28.jpg |
