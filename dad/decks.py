@@ -226,33 +226,35 @@ NOTE_BG3 = ('The four new cards all fit black-green. Last Gasp is cheap instant 
 LANDS_BG4 = [land_tile('forest-foil-full-art.jpg', 'Forest (foil)', 'The one basic land I have so far', official=False),
              land_box('9 Forest', '1 owned, 8 to add'), land_box('8 Swamp', 'all 8 to add')]
 bg4_creatures = copy.deepcopy(bg3_creatures)
+bg4_creatures['4 mana'] = [c for c in bg4_creatures['4 mana'] if c['name'] != 'Teyo, Diamondblade Mage']
+bg4_creatures['3 mana'].append(C('Inspired Tethermage','inspired-tethermage.jpg','{2}{G}','A plain 3/2 for three here (its counters need a planeswalker), but it fills a thin spot in the curve'))
 bg4_creatures['6+ mana'].append(C('Vinelasher Adept','vinelasher-adept-foil.jpg','{4}{G}{G}','Reach; puts three +1/+1 counters on a creature (itself makes a 5/7). Or cycle it for {2} to fetch any basic land'))
 bg4_spells = {'Removal': bg3_spells['Removal'], 'Value': [bg3_spells['Value'][0]]}
 bg4_side = {
  'Sideboard': [C('Murmuring Volume','murmuring-volume.jpg','{3}','Bring in if black mana keeps stalling or you want to hit five mana early. Taps for any colour. Swap for Vinelasher Adept.'),
                C('Rampart Hunter','rampart-hunter-copy-2.jpg','{3}{B}','Second copy. Bring in against fast ground decks for another deathtouch blocker. Swap for Theoretical Necromancer.'),
                C('Konstrari Improviser','konstrari-improviser.jpg','{1}{R/G}','Bring in against fast decks, for another two-drop that makes a Heartwood. Swap for Sureshot Sower.'),
-               C('Cast Away Doubt','cast-away-doubt.jpg','{2}{B}','Bring in against slow decks when you are not racing, because it hurts you too (2 damage each). Swap for Teyo, Diamondblade Mage.'),
+               C('Cast Away Doubt','cast-away-doubt.jpg','{2}{B}','Bring in against slow decks when you are not racing, because it hurts you too (2 damage each). Swap for Inspired Tethermage.'),
+               C('Teyo, Diamondblade Mage','teyo-diamondblade-mage.jpg','{3}{B}','Flash 3/1 that gives a creature deathtouch. Bring in against decks with a big creature you can ambush, or to pair with Compel Brutality. Swap for Inspired Tethermage.'),
                C('Restore with Empathy','restore-with-empathy.jpg','{2}{G}','Bring in against removal-heavy decks in long games, to rebuy your best permanent and gain 4 life. Swap for Bestial Incursion.'),
                C('Hapatra, the Desert Fang','hapatra-the-desert-fang.jpg','{2}{B}{B}{G}','Bring in against decks built around one big creature, in longer games when a high-cost card is in your graveyard. It needs two black. Swap for Theoretical Necromancer.'),
                C('Solve for Disappointment','solve-for-disappointment.jpg','{1}{B}','Bring in against slow decks, or ones built around a bomb, to take it out of their hand. Swap for Marwyn, the Preserver.'),
                C('Puppet Crafting','puppet-crafting.jpg','{1}{G}','Bring in against slow decks that let you set up a Heartwood token (from Hungering Puppetbeast or Konstrari Improviser) to turn into a 5/5. Swap for Budding Insurgent.'),
                C('Yargle, Glutton of Urborg','yargle-glutton-of-urborg.jpg','{4}{B}','Bring in against decks with little removal and few 3-power creatures, where a 9/3 for five dominates. Swap for Greenhouse Propagator.')],
  'Also considered': [C('Flourishing Grapple','flourishing-grapple-foil.jpg','{G}','Cheap fight spell, but its target must be red or white, so it is only good against those decks'),
-                     C('Inspired Tethermage','inspired-tethermage.jpg','{2}{G}','A plain 3/2 for three here: its counters need a planeswalker, which this deck does not have'),
                      C('Gardenize','gardenize.jpg','{1}{G}{G}','Ramps only when your creatures die, which is the wrong time'),
                      C('Loot, the Anomaly','loot-the-anomaly.jpg','{2}{B}','Printed -2/4; plays as a sturdy 2/4, but is the weakest three-drop')],
 }
-NOTE_BG4 = ('Compared with v3 there is one swap: Vinelasher Adept comes in for Murmuring Volume, and the lands go from 10 Forest and 7 Swamp to 9 and 8. '
+NOTE_BG4 = ('Compared with v3 there are two swaps: Vinelasher Adept comes in for Murmuring Volume and Inspired Tethermage for Teyo (to move a card from the crowded four slot to the thin three slot), and the lands go from 10 Forest and 7 Swamp to 9 and 8. '
             'Apex Witchstalker and Vinelasher Adept can both cycle for {2} to fetch any basic land, so the deck copes with a slow start and with flooding. '
-            'The curve is 7 cards at one or two mana, 3 at three, 7 at four, 3 at five and 3 at six or more, with 17 creatures and 6 spells. '
-            'Removal: Last Gasp, Silence the Echo, two Extended Absence, Compel Brutality and Yoshimaru. Fight and Compel Brutality work best with deathtouch (Cultivator, Rampart Hunter, Teyo). '
-            'The second Rampart Hunter and second Teyo stay in the sideboard because another four-drop would crowd a curve that is already heavy there. '
+            'The curve is 7 cards at two mana, 4 at three, 6 at four, 3 at five and 3 at six or more, with 17 creatures and 6 spells. '
+            'Removal: Last Gasp, Silence the Echo, two Extended Absence, Compel Brutality and Yoshimaru. Fight and Compel Brutality work best with deathtouch (Cultivator and Rampart Hunter). '
+            'Teyo and the second Rampart Hunter stay in the sideboard because another four-drop would crowd a curve that is already heavy there. '
             'Red-White got much deeper with the new cards, but it has less removal and smaller creatures, so this stays the best deck.')
 
 DECKS = [
  dict(id='black-green-4', title='Black-Green v4', data=(bg4_creatures, bg4_spells, bg4_side), file='black-green-4.dck', lands=LANDS_BG4, note=NOTE_BG4,
-      intro='The best deck from my whole collection, now 136 cards. It is Black-Green v3 with one swap, Vinelasher Adept for Murmuring Volume, and 9 Forest and 8 Swamp. It has the most removal, the biggest creatures and two ways to fetch a basic land. Tap any card to see it full size.'),
+      intro='The best deck from my whole collection, now 136 cards. It is Black-Green v3 with two swaps, Vinelasher Adept for Murmuring Volume and Inspired Tethermage for Teyo, and 9 Forest and 8 Swamp. It has the most removal, the biggest creatures and two ways to fetch a basic land. Tap any card to see it full size.'),
  dict(id='black-green', title='Black-Green', data=(creatures, spells, side), file='black-green.dck', lands=LANDS_BG, note=NOTE_BG,
       intro='A 40-card deck built from my Reality Fracture cards. Green carries the early game and the big finishers. Black adds removal and graveyard value. Tap any card to see it full size.'),
  dict(id='eddy', title='Eddy', data=make_eddy(), file='eddy.dck', lands=LANDS_BG, note=NOTE_BG,
