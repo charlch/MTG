@@ -224,7 +224,7 @@ def render_all(o, label):
     cards, tokens = read_inventory(o)
     total = sum(r['copies'] for r in cards)
     stats = ('<div class="stats"><div class="stat"><b>%d</b><span>cards in total</span></div><div class="stat"><b>%d</b><span>different cards</span></div>'
-             '<div class="stat"><b>%d</b><span>tokens and extras</span></div></div>' % (total, len(cards), len(tokens)))
+             '<div class="stat"><b>%d</b><span>tokens and extras</span></div></div>' % (total, len({r['card'].lower() for r in cards}), len(tokens)))
     h = ('<div class="panel" id="panel-%s-all" role="tabpanel" aria-labelledby="tab-%s-all" hidden>'
          '<p class="intro">Every card in %s\'s collection, in alphabetical order. Tap a card to see it larger. &times;2 means there are two copies.</p>%s'
          '<div class="find"><label class="sortl">Sort by <select data-sort aria-label="Sort cards by">'
