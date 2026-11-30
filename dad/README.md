@@ -2,13 +2,13 @@
 
 Photos of my FRA cards, one image per card, plus the original photos they were cut from.
 
-- `cards/` has one image per card (102 cards). Foil and non-foil copies are marked in the file name.
+- `cards/` has one image per card (136 cards). Foil and non-foil copies are marked in the file name.
 - `tokens-and-extras/` has the tokens, the emblem and the counter sticker sheet.
-- `photos/` has the 28 original photos, in the order they were taken (`photo-01.jpg` to `photo-28.jpg`).
+- `photos/` has the 38 original photos, in the order they were taken (`photo-01.jpg` to `photo-38.jpg`).
 
 The card details are in the Google Sheet "MTG card list - FRA collection".
 
-The four newest cards (Last Gasp, Jiang Yanggu, Yoshimaru, Edgar) were added on 2026-11-27 from a screenshot of a results list (`photo-24.jpg`), so their images in `cards/` are placeholders until the real cards are photographed.
+The four cards added on 2026-11-27 (Last Gasp, Jiang Yanggu, Yoshimaru and Edgar, Moonlit Sovereign) were first listed from a screenshot of a results list (`photo-24.jpg`). They were photographed on 2026-11-30 and their images in `cards/` are now the real cards. Second copies of a card are marked "copy 2" in the name.
 
 ## Index
 
@@ -104,10 +104,10 @@ The four newest cards (Last Gasp, Jiang Yanggu, Yoshimaru, Edgar) were added on 
 | Dedicated Commons | [cards/dedicated-commons.jpg](cards/dedicated-commons.jpg) | photo-22.jpg |
 | Counter sticker sheet | [tokens-and-extras/counter-sticker-sheet.jpg](tokens-and-extras/counter-sticker-sheet.jpg) | photo-23.jpg |
 | Forest (foil, full-art) | [cards/forest-foil-full-art.jpg](cards/forest-foil-full-art.jpg) | photo-23.jpg |
-| Last Gasp | [cards/last-gasp.jpg](cards/last-gasp.jpg) | photo-24.jpg |
-| Jiang Yanggu, Never Alone | [cards/jiang-yanggu-never-alone.jpg](cards/jiang-yanggu-never-alone.jpg) | photo-24.jpg |
-| Yoshimaru, Scrappy Stray | [cards/yoshimaru-scrappy-stray.jpg](cards/yoshimaru-scrappy-stray.jpg) | photo-24.jpg |
-| Edgar, Moonlit Sovereign | [cards/edgar-moonlit-sovereign.jpg](cards/edgar-moonlit-sovereign.jpg) | photo-24.jpg |
+| Last Gasp | [cards/last-gasp.jpg](cards/last-gasp.jpg) | photo-35.jpg |
+| Jiang Yanggu, Never Alone | [cards/jiang-yanggu-never-alone.jpg](cards/jiang-yanggu-never-alone.jpg) | photo-30.jpg |
+| Yoshimaru, Scrappy Stray | [cards/yoshimaru-scrappy-stray.jpg](cards/yoshimaru-scrappy-stray.jpg) | photo-31.jpg |
+| Edgar, Moonlit Sovereign | [cards/edgar-moonlit-sovereign.jpg](cards/edgar-moonlit-sovereign.jpg) | photo-31.jpg |
 | Meticulous Commons (foil) | [cards/meticulous-commons-foil.jpg](cards/meticulous-commons-foil.jpg) | photo-25.jpg |
 | Traxos, Scourge Eternal (foil) | [cards/traxos-scourge-eternal-foil.jpg](cards/traxos-scourge-eternal-foil.jpg) | photo-25.jpg |
 | Living Library (foil) | [cards/living-library-foil.jpg](cards/living-library-foil.jpg) | photo-25.jpg |
@@ -122,3 +122,37 @@ The four newest cards (Last Gasp, Jiang Yanggu, Yoshimaru, Edgar) were added on 
 | Divining Duelist (foil) | [cards/divining-duelist-foil.jpg](cards/divining-duelist-foil.jpg) | photo-27.jpg |
 | Charge the Sanctum (foil) | [cards/charge-the-sanctum-foil.jpg](cards/charge-the-sanctum-foil.jpg) | photo-28.jpg |
 | Edgar, Ancient Bloodlord (foil) | [cards/edgar-ancient-bloodlord-foil.jpg](cards/edgar-ancient-bloodlord-foil.jpg) | photo-28.jpg |
+| Tam, the Possibility | [cards/tam-the-possibility.jpg](cards/tam-the-possibility.jpg) | photo-29.jpg |
+| Dedicated Commons (copy 2) | [cards/dedicated-commons-copy-2.jpg](cards/dedicated-commons-copy-2.jpg) | photo-29.jpg |
+| Karn, Gilded Guardian | [cards/karn-gilded-guardian.jpg](cards/karn-gilded-guardian.jpg) | photo-29.jpg |
+| Roiling Canopy | [cards/roiling-canopy.jpg](cards/roiling-canopy.jpg) | photo-29.jpg |
+| Hallway Heckler (copy 2) | [cards/hallway-heckler-copy-2.jpg](cards/hallway-heckler-copy-2.jpg) | photo-30.jpg |
+| Sphinx's Approach (copy 2) | [cards/sphinxs-approach-copy-2.jpg](cards/sphinxs-approach-copy-2.jpg) | photo-30.jpg |
+| Yargle, Goliath of Otaria | [cards/yargle-goliath-of-otaria.jpg](cards/yargle-goliath-of-otaria.jpg) | photo-30.jpg |
+| Gardenize | [cards/gardenize.jpg](cards/gardenize.jpg) | photo-31.jpg |
+| Tethermage's Advantage | [cards/tethermages-advantage.jpg](cards/tethermages-advantage.jpg) | photo-31.jpg |
+| Winter, Team Player | [cards/winter-team-player.jpg](cards/winter-team-player.jpg) | photo-32.jpg |
+| Jiang Yanggu, Alone | [cards/jiang-yanggu-alone.jpg](cards/jiang-yanggu-alone.jpg) | photo-32.jpg |
+| Tetsuko Umezawa, Pursuer | [cards/tetsuko-umezawa-pursuer.jpg](cards/tetsuko-umezawa-pursuer.jpg) | photo-32.jpg |
+| Inspired Tethermage | [cards/inspired-tethermage.jpg](cards/inspired-tethermage.jpg) | photo-32.jpg |
+| Heartstring Puller (non-foil, copy 2) | [cards/heartstring-puller-non-foil-copy-2.jpg](cards/heartstring-puller-non-foil-copy-2.jpg) | photo-33.jpg |
+| Chandra's Emberling | [cards/chandras-emberling.jpg](cards/chandras-emberling.jpg) | photo-33.jpg |
+| Eardrum Rattler | [cards/eardrum-rattler.jpg](cards/eardrum-rattler.jpg) | photo-33.jpg |
+| Blazing Crescendo (copy 2) | [cards/blazing-crescendo-copy-2.jpg](cards/blazing-crescendo-copy-2.jpg) | photo-33.jpg |
+| Artifist Acumen (copy 2) | [cards/artifist-acumen-copy-2.jpg](cards/artifist-acumen-copy-2.jpg) | photo-34.jpg |
+| Loot, the Anomaly (copy 2) | [cards/loot-the-anomaly-copy-2.jpg](cards/loot-the-anomaly-copy-2.jpg) | photo-34.jpg |
+| Teyo, Diamondblade Mage (copy 2) | [cards/teyo-diamondblade-mage-copy-2.jpg](cards/teyo-diamondblade-mage-copy-2.jpg) | photo-34.jpg |
+| Yargle, Glutton of Urborg (copy 2) | [cards/yargle-glutton-of-urborg-copy-2.jpg](cards/yargle-glutton-of-urborg-copy-2.jpg) | photo-34.jpg |
+| Tetsuko Umezawa, Fugitive | [cards/tetsuko-umezawa-fugitive.jpg](cards/tetsuko-umezawa-fugitive.jpg) | photo-35.jpg |
+| Rampart Hunter (copy 2) | [cards/rampart-hunter-copy-2.jpg](cards/rampart-hunter-copy-2.jpg) | photo-35.jpg |
+| Shatterwing Pegasus | [cards/shatterwing-pegasus.jpg](cards/shatterwing-pegasus.jpg) | photo-35.jpg |
+| Loyal Tutor | [cards/loyal-tutor.jpg](cards/loyal-tutor.jpg) | photo-36.jpg |
+| Danitha, Sword of Hope | [cards/danitha-sword-of-hope.jpg](cards/danitha-sword-of-hope.jpg) | photo-36.jpg |
+| Rescue Girl, First Responder (copy 2) | [cards/rescue-girl-first-responder-copy-2.jpg](cards/rescue-girl-first-responder-copy-2.jpg) | photo-36.jpg |
+| Predictive Preparations (copy 2) | [cards/predictive-preparations-copy-2.jpg](cards/predictive-preparations-copy-2.jpg) | photo-36.jpg |
+| Fateshaper Aspirant (copy 2) | [cards/fateshaper-aspirant-copy-2.jpg](cards/fateshaper-aspirant-copy-2.jpg) | photo-37.jpg |
+| Theorix Metamage | [cards/theorix-metamage.jpg](cards/theorix-metamage.jpg) | photo-37.jpg |
+| Graft Surgeon (copy 2) | [cards/graft-surgeon-copy-2.jpg](cards/graft-surgeon-copy-2.jpg) | photo-37.jpg |
+| Paradox Shaper | [cards/paradox-shaper.jpg](cards/paradox-shaper.jpg) | photo-37.jpg |
+| Warrior's Blades | [cards/warriors-blades.jpg](cards/warriors-blades.jpg) | photo-38.jpg |
+| Frostbite Pyromental (standard frame) | [cards/frostbite-pyromental-standard.jpg](cards/frostbite-pyromental-standard.jpg) | photo-38.jpg |
