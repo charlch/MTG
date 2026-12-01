@@ -1,0 +1,37 @@
+[metadata]
+Name=Black-Green v5 (−Wrecking Gecko +Tinybones, Pocket Nuisance)
+[Main]
+1 Apex Witchstalker
+1 Bestial Incursion
+1 Budding Insurgent
+1 Carnivorous Cultivator
+1 Compel Brutality
+1 Edgar, Moonlit Sovereign
+2 Extended Absence
+10 Forest
+1 Greenhouse Propagator
+1 Hungering Puppetbeast
+1 Jiang Yanggu, Never Alone
+1 Last Gasp
+1 Loot, the Anomaly
+1 Marwyn, the Preserver
+1 Murmuring Volume
+2 Rampart Hunter
+1 Ruric Thar, Magecrusher
+1 Sureshot Sower
+7 Swamp
+1 Tinybones, Pocket Nuisance
+1 Titanbones, Towering Heart
+1 Vinelasher Adept
+1 Yoshimaru, Scrappy Stray
+[Sideboard]
+1 Cast Away Doubt
+1 Hapatra, the Desert Fang
+1 Konstrari Improviser
+1 Puppet Crafting
+1 Restore with Empathy
+1 Silence the Echo
+1 Solve for Disappointment
+1 Traxos, Scourge Eternal
+1 Wrecking Gecko
+1 Yargle, Glutton of Urborg
