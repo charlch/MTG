@@ -306,7 +306,22 @@ NOTE_BG5 = ('Changes from v4: Theoretical Necromancer, Inspired Tethermage and S
             'The curve is 6 cards at two mana, 4 at three, 7 at four, 3 at five and 3 at six or more, with 17 creatures and 6 spells. '
             'Removal is Last Gasp, two Extended Absence, Compel Brutality and Yoshimaru, plus the Hunters\' deathtouch trick. If an opponent has a bomb you cannot exile, bring in Silence the Echo.')
 
+# Black-Green v5 with one swap: Tinybones, Pocket Nuisance in for Wrecking Gecko.
+bg5t_creatures = copy.deepcopy(bg5_creatures)
+bg5t_creatures['3 mana'].append(C('Tinybones, Pocket Nuisance','tinybones-pocket-nuisance.jpg','{2}{B}','2/1; when it enters, each opponent discards a card, and whenever a player discards, it deals 1 damage to each opponent'))
+bg5t_creatures['5 mana'] = [c for c in bg5t_creatures['5 mana'] if c['name'] != 'Wrecking Gecko']
+bg5t_side = copy.deepcopy(bg5_side)
+bg5t_side['Sideboard'].append(C('Wrecking Gecko','wrecking-gecko.jpg','{4}{G}','Bring in against decks with big creatures or flyers where you want a 5/5 with ward 2 that is hard to remove, or when the opponent has few cards to discard. Swap for Tinybones, Pocket Nuisance.'))
+LANDS_BG5T = LANDS_BG
+NOTE_BG5T = ('Change from v5: Wrecking Gecko comes out and Tinybones, Pocket Nuisance comes in; the lands stay at 10 Forest and 7 Swamp. '
+             'Tinybones makes the opponent discard a card when it enters, and then deals 1 damage to them whenever anyone discards. '
+             'That works with the deck\'s own discards: Murmuring Volume, Sureshot Sower, and cycling Apex Witchstalker or Vinelasher Adept each cost you a card but ping the opponent for 1. '
+             'It also makes the curve lower: 5 cards at three mana and 2 at five, with 6 at two, 7 at four and 3 at six or more, still 17 creatures and 6 spells. '
+             'The trade is that a 2/1 body is much smaller than a 5/5 with ward 2, so Wrecking Gecko goes back in against decks with big creatures. Tinybones is black, so this deck has 8 black cards against 14 green ones.')
+
 DECKS = [
+ dict(id='black-green-5-tinybones', title='Black-Green v5 (Tinybones)', data=(bg5t_creatures, bg5_spells, bg5t_side), file='black-green-5-wrecking-gecko-tinybones-pocket-nuisance.dck', lands=LANDS_BG5T, note=NOTE_BG5T,
+      intro='Black-Green v5 with one swap: Tinybones, Pocket Nuisance comes in for Wrecking Gecko. It makes the opponent discard and pings them whenever anyone discards, which suits the cards in this deck that discard or cycle. Tap any card to see it full size.'),
  dict(id='black-green-5', title='Black-Green v5', data=(bg5_creatures, bg5_spells, bg5_side), file='black-green-5.dck', lands=LANDS_BG5, note=NOTE_BG5,
       intro='The best deck from my whole collection, now 136 cards. It is Black-Green v4 with three swaps (the second Rampart Hunter, Murmuring Volume and Loot, the Anomaly in; Theoretical Necromancer, Inspired Tethermage and Silence the Echo out) and 10 Forest and 7 Swamp to match how green the deck is. Tap any card to see it full size.'),
  dict(id='black-green-4', title='Black-Green v4', data=(bg4_creatures, bg4_spells, bg4_side), file='black-green-4.dck', lands=LANDS_BG4, note=NOTE_BG4,
