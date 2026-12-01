@@ -253,6 +253,22 @@ NOTE_BG4 = ('Compared with v3 there are two swaps: Vinelasher Adept comes in for
             'Red-White got much deeper with the new cards, but it has less removal and smaller creatures, so this stays the best deck.')
 
 
+# Black-Green v4 with the second Rampart Hunter in for Inspired Tethermage.
+bg4h_creatures = copy.deepcopy(bg4_creatures)
+bg4h_creatures['3 mana'] = [c for c in bg4h_creatures['3 mana'] if c['name'] != 'Inspired Tethermage']
+bg4h_creatures['4 mana'].append(C('Rampart Hunter','rampart-hunter-copy-2.jpg','{3}{B}','Second copy: deathtouch 3/3 with a combat trick'))
+bg4h_side = copy.deepcopy(bg4_side)
+bg4h_side['Sideboard'] = [c for c in bg4h_side['Sideboard'] if c['name'] != 'Rampart Hunter']
+for c in bg4h_side['Sideboard']:
+    for k, v in c.items():
+        if isinstance(v, str) and v.endswith('Swap for Inspired Tethermage.'):
+            c[k] = v.replace('Swap for Inspired Tethermage.', 'Swap for Rampart Hunter.')
+bg4h_side['Also considered'].insert(0, C('Inspired Tethermage','inspired-tethermage.jpg','{2}{G}','A plain 3/2 for three here, because its counters need a planeswalker; it was in v4 and came out for the second Rampart Hunter'))
+NOTE_BG4H = ('Compared with v4 there is one swap: the second Rampart Hunter comes in for Inspired Tethermage, and the lands stay at 9 Forest and 8 Swamp. '
+             'That gives three deathtouch bodies with Cultivator, so Compel Brutality and Yoshimaru kill almost anything. The cost is a heavier curve: 7 cards at two mana, 3 at three, 7 at four, 3 at five and 3 at six or more, still 17 creatures and 6 spells. '
+             'Teyo and Cast Away Doubt now swap for Rampart Hunter instead of Tethermage. Apex Witchstalker and Vinelasher Adept can still cycle for {2} to fetch any basic land.')
+
+
 # Black-Green v5: built from the whole 136-card collection, with the mana and curve checked by simulation.
 bg5_creatures = {
  '2 mana': [C('Carnivorous Cultivator','carnivorous-cultivator.jpg','{1}{G}','Deathtouch 2/3 that gets lands back'),
@@ -320,6 +336,8 @@ NOTE_BG5T = ('Change from v5: Wrecking Gecko comes out and Tinybones, Pocket Nui
              'The trade is that a 2/1 body is much smaller than a 5/5 with ward 2, so Wrecking Gecko goes back in against decks with big creatures. Tinybones is black, so this deck has 8 black cards against 14 green ones.')
 
 DECKS = [
+ dict(id='black-green-4-two-hunters', title='Black-Green v4 (two Rampart Hunters)', data=(bg4h_creatures, bg4_spells, bg4h_side), file='black-green-4-two-rampart-hunters.dck', lands=LANDS_BG4, note=NOTE_BG4H,
+      intro='Black-Green v4 with one swap: the second Rampart Hunter comes in for Inspired Tethermage. It adds another deathtouch blocker for Compel Brutality and Yoshimaru to work with. Tap any card to see it full size.'),
  dict(id='black-green-5-tinybones', title='Black-Green v5 (Tinybones)', data=(bg5t_creatures, bg5_spells, bg5t_side), file='black-green-5-wrecking-gecko-tinybones-pocket-nuisance.dck', lands=LANDS_BG5T, note=NOTE_BG5T,
       intro='Black-Green v5 with one swap: Tinybones, Pocket Nuisance comes in for Wrecking Gecko. It makes the opponent discard and pings them whenever anyone discards, which suits the cards in this deck that discard or cycle. Tap any card to see it full size.'),
  dict(id='black-green-5', title='Black-Green v5', data=(bg5_creatures, bg5_spells, bg5_side), file='black-green-5.dck', lands=LANDS_BG5, note=NOTE_BG5,
