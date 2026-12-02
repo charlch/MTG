@@ -363,7 +363,37 @@ NOTE_BG5K = ('Change from v5: Ruric Thar, Magecrusher comes out and Verdant Krak
              'The curve is 6 cards at two mana, 4 at three, 7 at four, 3 at five and 3 at six or more, with 17 creatures and 6 spells. '
              'Verdant Kraken has no photo in the collection yet, so its image on the page comes from Scryfall.')
 
+# Black-Green v4 (two Rampart Hunters) with Vraska, the Cutting Glare in for Theoretical Necromancer.
+bg4v_creatures = copy.deepcopy(bg4h_creatures)
+bg4v_creatures['3 mana'] = [c for c in bg4v_creatures['3 mana'] if c['name'] != 'Theoretical Necromancer']
+bg4v_creatures['3 mana'].append(C('Vraska, the Cutting Glare','vraska-the-cutting-glare-placeholder.jpg','{B}{B}{G}','4/4 deathtouch; if you control six or more lands when it enters, destroy target permanent an opponent controls (they get a Treasure). No photo yet, the page shows the official image'))
+bg4v_side = copy.deepcopy(bg4h_side)
+for c in bg4v_side['Sideboard']:
+    c['note'] = c['note'].replace('Swap for Theoretical Necromancer.', 'Swap for Vraska, the Cutting Glare.')
+bg4v_side['Also considered'].insert(0, C('Theoretical Necromancer','theoretical-necromancer.jpg','{2}{B}','4/1 for three that dies to any blocker; it was in v4 and came out for Vraska'))
+NOTE_BG4V = ('Compared with Black-Green v4 (two Rampart Hunters) there is one swap: Theoretical Necromancer comes out and Vraska, the Cutting Glare comes in; the lands stay at 9 Forest and 8 Swamp. '
+             'Vraska is a 4/4 deathtouch for three, and if you control six or more lands when she enters she destroys any permanent an opponent controls, which covers artifacts, enchantments and lands as well as the creatures and planeswalkers the rest of the removal handles. '
+             'She needs two black mana, and 8 Swamps gives about 66% by turn 4 and 77% by turn 6, so she is usually a turn 6 to 8 play, which is when her removal switches on anyway. '
+             'The curve is unchanged: 7 cards at two mana, 3 at three, 7 at four, 3 at five and 3 at six or more, with 17 creatures and 6 spells. '
+             'Vraska has no photo in the collection yet, so her image on the page comes from Scryfall.')
+
+# Black-Green v4 (two Rampart Hunters) with Verdant Kraken in for Ruric Thar, Magecrusher.
+bg4k_creatures = copy.deepcopy(bg4h_creatures)
+bg4k_creatures['6+ mana'] = [c for c in bg4k_creatures['6+ mana'] if c['name'] != 'Ruric Thar, Magecrusher']
+bg4k_creatures['6+ mana'].append(C('Verdant Kraken','verdant-kraken-placeholder.jpg','{4}{G}{G}{G}','6/6; at the beginning of each player\'s upkeep you create a 3/3 Forest Tentacle land creature token that taps for {G}. No photo yet, the page shows the official image'))
+bg4k_side = copy.deepcopy(bg4h_side)
+bg4k_side['Sideboard'].append(C('Ruric Thar, Magecrusher','ruric-thar-magecrusher.jpg','{5}{G}{G}','Bring in against decks with few ways to chump a 7/7 trampler or little targeted removal. Swap for Verdant Kraken.'))
+NOTE_BG4K = ('Compared with Black-Green v4 (two Rampart Hunters) there is one swap: Ruric Thar, Magecrusher comes out and Verdant Kraken comes in; the lands stay at 9 Forest and 8 Swamp. '
+             'The Kraken costs seven like Ruric Thar, so the curve does not change, but it needs GGG as well. It makes a 3/3 land creature at every player\'s upkeep, so you get two a turn cycle, and those tokens tap for green. '
+             'It is slow: only about 35% of games have seven lands by turn 8, with only 9 Forests for the GGG. Apex Witchstalker and Vinelasher Adept can still cycle for {2} to fetch a basic land. '
+             'The curve is 7 cards at two mana, 3 at three, 7 at four, 3 at five and 3 at six or more, with 17 creatures and 6 spells. '
+             'Verdant Kraken has no photo in the collection yet, so its image on the page comes from Scryfall.')
+
 DECKS = [
+ dict(id='black-green-4-hunters-vraska', title='Black-Green v4 (two Hunters, Vraska)', data=(bg4v_creatures, bg4_spells, bg4v_side), file='black-green-4-two-rampart-hunters-vraska-the-cutting-glare.dck', lands=LANDS_BG4, note=NOTE_BG4V,
+      intro='Black-Green v4 (two Rampart Hunters) with one swap: Vraska, the Cutting Glare comes in for Theoretical Necromancer. She is a deathtouch 4/4 for three that, late in the game, also destroys any permanent. Tap any card to see it full size.'),
+ dict(id='black-green-4-hunters-kraken', title='Black-Green v4 (two Hunters, Verdant Kraken)', data=(bg4k_creatures, bg4_spells, bg4k_side), file='black-green-4-two-rampart-hunters-verdant-kraken.dck', lands=LANDS_BG4, note=NOTE_BG4K,
+      intro='Black-Green v4 (two Rampart Hunters) with one swap: Verdant Kraken comes in for Ruric Thar, Magecrusher. It is a 6/6 for seven that makes a 3/3 land creature at every upkeep. Tap any card to see it full size.'),
  dict(id='black-green-5-vraska', title='Black-Green v5 (Vraska)', data=(bg5v_creatures, bg5_spells, bg5v_side), file='black-green-5-vraska-the-cutting-glare.dck', lands=LANDS_BG5V, note=NOTE_BG5V,
       intro='Black-Green v5 with one swap: Vraska, the Cutting Glare comes in for Loot, the Anomaly. She is a deathtouch 4/4 for three that, late in the game, also destroys any permanent. Tap any card to see it full size.'),
  dict(id='black-green-5-kraken', title='Black-Green v5 (Verdant Kraken)', data=(bg5k_creatures, bg5_spells, bg5k_side), file='black-green-5-verdant-kraken.dck', lands=LANDS_BG5K, note=NOTE_BG5K,
