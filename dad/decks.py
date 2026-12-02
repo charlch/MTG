@@ -335,7 +335,39 @@ NOTE_BG5T = ('Change from v5: Wrecking Gecko comes out and Tinybones, Pocket Nui
              'It also makes the curve lower: 5 cards at three mana and 2 at five, with 6 at two, 7 at four and 3 at six or more, still 17 creatures and 6 spells. '
              'The trade is that a 2/1 body is much smaller than a 5/5 with ward 2, so Wrecking Gecko goes back in against decks with big creatures. Tinybones is black, so this deck has 8 black cards against 14 green ones.')
 
+# Black-Green v5 with Vraska, the Cutting Glare in for Loot, the Anomaly.
+bg5v_creatures = copy.deepcopy(bg5_creatures)
+bg5v_creatures['3 mana'] = [c for c in bg5v_creatures['3 mana'] if c['name'] != 'Loot, the Anomaly']
+bg5v_creatures['3 mana'].append(C('Vraska, the Cutting Glare','vraska-the-cutting-glare-placeholder.jpg','{B}{B}{G}','4/4 deathtouch; if you control six or more lands when it enters, destroy target permanent an opponent controls (they get a Treasure). No photo yet, the page shows the official image'))
+bg5v_side = copy.deepcopy(bg5_side)
+for c in bg5v_side['Sideboard']:
+    c['note'] = c['note'].replace('Swap for Loot, the Anomaly.', 'Swap for Vraska, the Cutting Glare.')
+bg5v_side['Sideboard'].append(C('Loot, the Anomaly','loot-the-anomaly.jpg','{2}{B}','Bring in when you cannot find BB for Vraska, for a sturdy early blocker. Swap for Vraska, the Cutting Glare.'))
+LANDS_BG5V = LANDS_BG
+NOTE_BG5V = ('Change from v5: Loot, the Anomaly comes out and Vraska, the Cutting Glare comes in; the lands stay at 10 Forest and 7 Swamp. '
+             'Vraska is a 4/4 deathtouch for three, and if you control six or more lands when she enters she destroys any permanent an opponent controls, which covers artifacts, enchantments and lands as well as the creatures and planeswalkers the rest of the removal handles. '
+             'The catch is that she needs two black mana with only 7 Swamps (plus Murmuring Volume): about 57% by turn 4 and 69% by turn 6, so she is usually a turn 6 to 8 play, which is when her removal switches on anyway. '
+             'The curve is 6 cards at two mana, 4 at three, 7 at four, 3 at five and 3 at six or more, still 17 creatures and 6 spells. '
+             'Vraska has no photo in the collection yet, so her image on the page comes from Scryfall.')
+
+# Black-Green v5 with Verdant Kraken in for Ruric Thar, Magecrusher.
+bg5k_creatures = copy.deepcopy(bg5_creatures)
+bg5k_creatures['6+ mana'] = [c for c in bg5k_creatures['6+ mana'] if c['name'] != 'Ruric Thar, Magecrusher']
+bg5k_creatures['6+ mana'].append(C('Verdant Kraken','verdant-kraken-placeholder.jpg','{4}{G}{G}{G}','6/6; at the beginning of each player\'s upkeep you create a 3/3 Forest Tentacle land creature token that taps for {G}. No photo yet, the page shows the official image'))
+bg5k_side = copy.deepcopy(bg5_side)
+bg5k_side['Sideboard'].append(C('Ruric Thar, Magecrusher','ruric-thar-magecrusher.jpg','{5}{G}{G}','Bring in against decks with lots of targeted removal or few ways to chump a 7/7 trampler. Swap for Verdant Kraken.'))
+LANDS_BG5K = LANDS_BG
+NOTE_BG5K = ('Change from v5: Ruric Thar, Magecrusher comes out and Verdant Kraken comes in; the lands stay at 10 Forest and 7 Swamp. '
+             'The Kraken costs seven like Ruric Thar, so the curve does not change, but it needs GGG as well. It makes a 3/3 land creature at every player\'s upkeep, so you get two a turn cycle, and those tokens tap for green. '
+             'It is slow: only about 35% of games have seven lands by turn 8, and the deck already has Apex Witchstalker and Vinelasher Adept at six. Vinelasher Adept and Apex Witchstalker can still cycle for a basic land to help get there. '
+             'The curve is 6 cards at two mana, 4 at three, 7 at four, 3 at five and 3 at six or more, with 17 creatures and 6 spells. '
+             'Verdant Kraken has no photo in the collection yet, so its image on the page comes from Scryfall.')
+
 DECKS = [
+ dict(id='black-green-5-vraska', title='Black-Green v5 (Vraska)', data=(bg5v_creatures, bg5_spells, bg5v_side), file='black-green-5-vraska-the-cutting-glare.dck', lands=LANDS_BG5V, note=NOTE_BG5V,
+      intro='Black-Green v5 with one swap: Vraska, the Cutting Glare comes in for Loot, the Anomaly. She is a deathtouch 4/4 for three that, late in the game, also destroys any permanent. Tap any card to see it full size.'),
+ dict(id='black-green-5-kraken', title='Black-Green v5 (Verdant Kraken)', data=(bg5k_creatures, bg5_spells, bg5k_side), file='black-green-5-verdant-kraken.dck', lands=LANDS_BG5K, note=NOTE_BG5K,
+      intro='Black-Green v5 with one swap: Verdant Kraken comes in for Ruric Thar, Magecrusher. It is a 6/6 for seven that makes a 3/3 land creature at every upkeep. Tap any card to see it full size.'),
  dict(id='black-green-4-two-hunters', title='Black-Green v4 (two Rampart Hunters)', data=(bg4h_creatures, bg4_spells, bg4h_side), file='black-green-4-two-rampart-hunters.dck', lands=LANDS_BG4, note=NOTE_BG4H,
       intro='Black-Green v4 with one swap: the second Rampart Hunter comes in for Inspired Tethermage. It adds another deathtouch blocker for Compel Brutality and Yoshimaru to work with. Tap any card to see it full size.'),
  dict(id='black-green-5-tinybones', title='Black-Green v5 (Tinybones)', data=(bg5t_creatures, bg5_spells, bg5t_side), file='black-green-5-wrecking-gecko-tinybones-pocket-nuisance.dck', lands=LANDS_BG5T, note=NOTE_BG5T,
