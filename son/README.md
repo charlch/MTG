@@ -2,7 +2,7 @@
 
 Photos of Son's cards, one image per card, plus the original photos they were cut from. Most cards are Reality Fracture (FRA); there are also Marvel (MSH, MAR), Avatar (TLA), The Hobbit (HOB), Jumpstart 2025 (J25) and Special Guests (SPG) cards.
 
-**The cards photographed on 25 December 2026 are the whole collection: 195 cards (145 different), including 21 basic lands carried over from 28 October 2026 (none were photographed this time), plus 6 tokens (also not re-photographed).** The Copies column counts how many times a card appears in those photos.
+**The cards photographed on 25 December 2026 are the whole collection: 195 cards (145 different), including 21 basic lands carried over from 28 October 2026 (none were photographed this time), plus 6 tokens (also not re-photographed).** He has enough basic lands of every type for any deck. The Copies column counts how many times a card appears in those photos.
 
 - `cards/` has one image per card, `tokens-and-extras/` has the tokens, `photos/` has the original photos, `thumbs/` has the small versions used by the page (made by `tools/build_site.py`), `decks/` has one `.dck` file per deck and `decks.py` has the data for the deck page.
 - Foil copies are marked `foil` in the notes.
