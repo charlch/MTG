@@ -200,6 +200,58 @@ LANDS_RA = [land_box('8 Plains', 'basic lands'), land_box('9 Mountain', 'basic l
 NOTE_R = "The strongest 40 as I judge it (not yet play-tested): red-white, for burn plus white's flyers. Curve: 3 spells at 1 mana, 9 at 2, 5 at 3, 6 at 4 or more, with 17 lands. Well balanced, with 16 creatures and seven removal or big spells. Weak spot: very big ground creatures can outsize the early drops."
 NOTE_RA = 'Attack from turn one and use burn to clear blockers or finish. Curve: 5 spells at 1 mana, 13 at 2, 3 at 3, 2 at 4, with 17 lands; 15 creatures and 8 spells. Weak spot: long games.'
 
+# ---- Best Reality Fracture only deck ----
+f_creatures = {
+ '1 mana': [
+    C('Liliana the Faultless','liliana-the-faultless.jpg','{W}','1/1: gain 1 life whenever another creature or planeswalker enters'),
+    C('Liliana the Faultless','liliana-the-faultless.jpg','{W}','1/1: gain 1 life whenever another creature or planeswalker enters'),
+    C('Marwyn, the Clearcutter','marwyn-the-clearcutter.jpg','{R}','2/1 for one; cashes in a spare land for a card'),
+ ],
+ '2 mana': [
+    C('Tomik, Orzhov Lawmage','tomik-orzhov-lawmage-foil.jpg','{1}{W}','2/1 flyer; can give a creature with a counter flying'),
+    C('Campus Crier','campus-crier.jpg','{1}{W}','3/1 for two'),
+    C('Skilled Battlecarver','skilled-battlecarver.jpg','{1}{R}','2/1 with first strike when attacking'),
+    C('Skilled Battlecarver','skilled-battlecarver.jpg','{1}{R}','2/1 with first strike when attacking'),
+    C('Skilled Battlecarver','skilled-battlecarver.jpg','{1}{R}','2/1 with first strike when attacking'),
+ ],
+ '3 mana': [
+    C('Koth, the Geomancer','koth-the-geomancer.jpg','{2}{R}','Every land you play pings the opponent'),
+    C('Koth, the Geomancer','koth-the-geomancer.jpg','{2}{R}','Every land you play pings the opponent'),
+    C('Koth of the Homestead','koth-of-the-homestead.jpg','{2}{W}','Each land gains 1 life; each Plains also gives a counter'),
+    C('Lyra, Archangel of Dawn','lyra-archangel-of-dawn.jpg','{2}{W}','3/3 flyer that grows when you gain life'),
+    C('Keeper of the Quiet Hour','keeper-of-the-quiet-hour.jpg','{3}','3/2 that brings a Jace token'),
+ ],
+ '4 mana': [
+    C('Blossom-Blessed Angel','blossom-blessed-angel.jpg','{3}{W}','2/4 flying, vigilance'),
+    C('Blossom-Blessed Angel','blossom-blessed-angel.jpg','{3}{W}','2/4 flying, vigilance'),
+    C('Thalia, the Survivor','thalia-the-survivor-foil.jpg','{3}{W}','3/4 lifelink'),
+    C('Tetsuko Umezawa, Pursuer','tetsuko-umezawa-pursuer.jpg','{3}{R}','2/4 double strike'),
+ ],
+}
+f_spells = {
+ 'Removal': [
+    C('No Admittance','no-admittance.jpg','{1}{R}','3 damage to a creature or the opponent'),
+    C('No Admittance','no-admittance.jpg','{1}{R}','3 damage to a creature or the opponent'),
+    C('Prophesied End','prophesied-end.jpg','{1}{W}','Destroy a creature'),
+    C('Prophesied End','prophesied-end.jpg','{1}{W}','Destroy a creature'),
+ ],
+ 'Big cards': [
+    C('Way of the Warlord','way-of-the-warlord.jpg','{2}{R}','A big Jace that can burn creatures and the opponent'),
+    C("Warrior's Blades",'warriors-blades.jpg','{2}{R}{W}','3 damage, 3 life, then equips a creature'),
+ ],
+}
+f_side = {
+ 'Sideboard': [
+    C('Blazing Crescendo','blazing-crescendo.jpg','{1}{R}','+3/+1 and an extra card'),
+    C('Eardrum Rattler','eardrum-rattler.jpg','{1}{R}','Makes a small attacker unblockable'),
+    C('Campus Crier','campus-crier.jpg','{1}{W}','3/1 for two'),
+    C('Keeper of the Quiet Hour','keeper-of-the-quiet-hour.jpg','{3}','3/2 that brings a Jace token'),
+    C('Refute Destiny','refute-destiny-foil.jpg','{1}{W}','Against green or blue decks'),
+ ],
+}
+LANDS_F = [land_box('9 Plains', 'basic lands'), land_box('8 Mountain', 'basic lands')]
+NOTE_F = 'Reality Fracture cards only (basic lands aside). Curve: 3 spells at 1 mana, 9 at 2, 6 at 3, 5 at 4 or more, with 17 lands. 17 creatures, 4 removal spells, 2 big spells. Weak spot: less removal than the all-sets deck, and no Settle the Wreckage to answer a big attack.'
+
 DECKS = [
  dict(id='best', title='Best Deck (Red-White)', file='best-red-white.dck',
       intro='The very best 40: burn, removal and flyers.',
@@ -207,6 +259,9 @@ DECKS = [
  dict(id='aggro', title='Aggro (Red-White)', file='aggro-red-white.dck',
       intro='Fast: cheap attackers, burn and pump.',
       data=(ra_creatures, ra_spells, ra_side), lands=LANDS_RA, note=NOTE_RA),
+ dict(id='fra', title='Best FRA Only (Red-White)', file='fra-red-white.dck',
+      intro='The best 40 using only Reality Fracture cards.',
+      data=(f_creatures, f_spells, f_side), lands=LANDS_F, note=NOTE_F),
  dict(id='gw-midrange', title='Green-White Midrange', file='midrange-green-white.dck',
       intro='The green-white option: seven removal spells, sturdy creatures and flyers.',
       data=(b_creatures, b_spells, b_side), lands=LANDS_B, note=NOTE_B),
