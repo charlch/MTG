@@ -592,6 +592,16 @@ rg_spells = {
 }
 LANDS_RG = [land_tile('rockfall-vale.jpg', 'Rockfall Vale', 'Dual land'), land_box('8 Mountain', 'basic lands'), land_box('8 Forest', 'basic lands')]
 
+# ---- Green-White Midrange v2: tuned against Dad's Black-Green v5 ----
+_out = {'Wary Farmer', 'Go Nuts!'}
+_in = {'Refute Destiny', 'Destined Confrontation'}
+b2_creatures = {g: [c for c in cards if c['name'] not in _out] for g, cards in b_creatures.items()}
+b2_spells = {g: [c for c in cards if c['name'] not in _out] for g, cards in b_spells.items()}
+b2_spells['Removal'] += [c for c in b_side['Sideboard'] if c['name'] in _in]
+b2_side = {'Sideboard': [c for c in b_side['Sideboard'] if c['name'] not in _in]
+    + [c for g in (b_creatures, b_spells) for cards in g.values() for c in cards if c['name'] in _out]}
+NOTE_B2 = "Changes from Green-White: Wary Farmer and Go Nuts! come out; Refute Destiny and Destined Confrontation come in from the sideboard. Curve: 2 spells at 1 mana, 10 at 2, 4 at 3, 7 at 4 or more, with 17 lands. Balance: heavier on answers and lighter at three mana. Refute Destiny only hits green or blue, so swap it back for Go Nuts! against other decks. Not yet play-tested."
+
 DECKS = [
  dict(id='best', title='Best Deck (Red-White)', file='best-red-white.dck',
       intro='The very best 40: burn, removal and flyers.',
@@ -605,6 +615,9 @@ DECKS = [
  dict(id='gw-midrange', title='Green-White', file='midrange-green-white.dck',
       intro='The green-white option: seven removal spells, sturdy creatures and flyers.',
       data=(b_creatures, b_spells, b_side), lands=LANDS_B, note=NOTE_B),
+ dict(id='gw-midrange-v2', title='Green-White v2', file='midrange-green-white-v2.dck',
+      intro="Green-White with more answers to big creatures, for playing Dad's Black-Green v5.",
+      data=(b2_creatures, b2_spells, b2_side), lands=LANDS_B, note=NOTE_B2),
  dict(id='wu', title='White-Blue', file='white-blue.dck',
       intro='Flyers, with two lock-down auras.',
       data=(wu_creatures, wu_spells, {}), lands=LANDS_WU, note='Curve: 2 spells at 1 mana, 9 at 2, 7 at 3, 5 at 4 or more, with 17 lands. 18 creatures. Weak spot: few big ground creatures; wins in the air.'),
