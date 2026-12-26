@@ -38,6 +38,10 @@ The page has an "Official | Our photos" switch (Official is the default, the cho
 
 Work out whose cards or deck it is before touching anything, and only edit that person's folder. If it isn't clear, ask. Don't copy files between `dad/` and `son/`, and don't use one person's card photos in the other's deck.
 
+## Dream decks
+
+A deck marked `dream=True` in `decks.py` was asked for as a wish list: it uses cards that are not owned (shown with `cards/not-owned.jpg` when there is no official image) and may break the 23 spells / 17 lands rule. Never count its cards as part of a collection.
+
 ## When a new deck is suggested
 
 Whenever you suggest a new deck, also add it to the repo in the same change. `<p>` below means `dad` or `son`.

@@ -602,6 +602,68 @@ b2_side = {'Sideboard': [c for c in b_side['Sideboard'] if c['name'] not in _in]
     + [c for g in (b_creatures, b_spells) for cards in g.values() for c in cards if c['name'] in _out]}
 NOTE_B2 = "Changes from Green-White: Wary Farmer and Go Nuts! come out; Refute Destiny and Destined Confrontation come in from the sideboard. Curve: 2 spells at 1 mana, 10 at 2, 4 at 3, 7 at 4 or more, with 17 lands. Balance: heavier on answers and lighter at three mana. Refute Destiny only hits green or blue, so swap it back for Go Nuts! against other decks. Not yet play-tested."
 
+# ---- Dream decks: cards not in the collection (asked for on 2026-12-26) ----
+df_creatures = {
+ 'Creatures': [
+    *[C('Liliana the Faultless', 'not-owned.jpg', '{W}', 'Gains life as your creatures and planeswalkers arrive', set='fra')]*2,
+    *[C('Enlightened Confidant', 'not-owned.jpg', '{1}{W}', 'Lifelink; turns life gain into cards', set='fra')]*4,
+    *[C('Master of Barbs', 'not-owned.jpg', '{1}{R}', 'Menace; pumps your team on non-combat damage', set='fra')]*4,
+ ],
+}
+df_spells = {
+ 'Spells': [
+    *[C('Ajani Resolute', 'not-owned.jpg', '{1}{W}', 'Grows on life gain; makes Cat Soldiers', set='fra')]*4,
+    *[C('No Admittance', 'not-owned.jpg', '{1}{R}', '3 damage to clear the way or finish', set='fra')]*3,
+    *[C('Chandra, Torch of Defiance', 'not-owned.jpg', '{2}{R}{R}', 'Cards, mana, removal and damage', set='fra')]*4,
+    *[C('Ajani Unrelenting', 'not-owned.jpg', '{4}{R}{R}', 'Sweeps everything except your tokens', set='fra')]*2,
+ ],
+}
+da_creatures = {
+ 'Creatures': [
+    *[C("Thassa's Oracle", 'not-owned.jpg', '{U}{U}', 'Wins when your library is empty', set='thb')]*2,
+    *[C('Blightsteel Colossus', 'not-owned.jpg', '{12}', 'Tinker it in; one hit wins', set='mbs')]*1,
+ ],
+}
+da_spells = {
+ 'Fast mana': [
+    *[C('Black Lotus', 'not-owned.jpg', '{0}', 'Three mana for free', set='lea')]*1,
+    *[C('Mox Sapphire', 'not-owned.jpg', '{0}', 'Free blue mana', set='lea')]*1,
+    *[C('Mox Jet', 'not-owned.jpg', '{0}', 'Free black mana', set='lea')]*1,
+    *[C('Mox Pearl', 'not-owned.jpg', '{0}', 'Free mana', set='lea')]*1,
+    *[C('Mox Ruby', 'not-owned.jpg', '{0}', 'Free mana', set='lea')]*1,
+    *[C('Mox Emerald', 'not-owned.jpg', '{0}', 'Free mana', set='lea')]*1,
+    *[C('Sol Ring', 'not-owned.jpg', '{1}', 'Two mana a turn', set='lea')]*1,
+    *[C('Mana Crypt', 'not-owned.jpg', '{0}', 'Two free mana a turn', set='2xm')]*1,
+    *[C('Mana Vault', 'not-owned.jpg', '{1}', 'Burst of three mana', set='lea')]*1,
+ ],
+ 'Cards and tutors': [
+    *[C('Ancestral Recall', 'not-owned.jpg', '{U}', 'Draw three', set='lea')]*1,
+    *[C('Time Walk', 'not-owned.jpg', '{1}{U}', 'Extra turn', set='lea')]*1,
+    *[C('Timetwister', 'not-owned.jpg', '{2}{U}', 'Fresh seven cards', set='lea')]*1,
+    *[C('Brainstorm', 'not-owned.jpg', '{U}', 'Sorts your hand', set='ice')]*1,
+    *[C('Ponder', 'not-owned.jpg', '{U}', 'Finds the next piece', set='lrw')]*1,
+    *[C('Preordain', 'not-owned.jpg', '{U}', 'Finds the next piece', set='m11')]*1,
+    *[C('Demonic Tutor', 'not-owned.jpg', '{1}{B}', 'Fetch any card', set='lea')]*1,
+    *[C('Vampiric Tutor', 'not-owned.jpg', '{B}', 'Fetch any card to the top', set='vis')]*1,
+    *[C('Mystical Tutor', 'not-owned.jpg', '{U}', 'Fetch an instant or sorcery', set='mir')]*1,
+    *[C("Yawgmoth's Will", 'not-owned.jpg', '{2}{B}', 'Replay your graveyard', set='usg')]*1,
+ ],
+ 'Win and protect': [
+    *[C('Demonic Consultation', 'not-owned.jpg', '{B}', "Empties your library for Thassa's Oracle", set='ice')]*1,
+    *[C('Tinker', 'not-owned.jpg', '{2}{U}', 'Turns a Mox into Blightsteel Colossus', set='ulg')]*1,
+    *[C('Time Vault', 'not-owned.jpg', '{2}', 'With Voltaic Key: endless turns', set='lea')]*1,
+    *[C('Voltaic Key', 'not-owned.jpg', '{1}', 'Untaps Time Vault', set='usg')]*1,
+    *[C('Force of Will', 'not-owned.jpg', '{3}{U}{U}', 'Stops their answer, even with no mana', set='all')]*4,
+ ],
+}
+LANDS_DF = [land_box('9 Plains', 'basic lands'), land_box('8 Mountain', 'basic lands')]
+LANDS_DA = [
+    *[land_tile('not-owned.jpg', 'Underground Sea', '', set='lea')]*4,
+    *[land_tile('not-owned.jpg', 'Polluted Delta', '', set='ons')]*4,
+    *[land_tile('not-owned.jpg', 'Tolarian Academy', '', set='usg')]*1,
+    *[land_tile('not-owned.jpg', 'Island', '', set='lea')]*1,
+]
+
 DECKS = [
  dict(id='best', title='Best Deck (Red-White)', file='best-red-white.dck',
       intro='The very best 40: burn, removal and flyers.',
@@ -618,6 +680,12 @@ DECKS = [
  dict(id='gw-midrange-v2', title='Green-White v2', file='midrange-green-white-v2.dck',
       intro="Green-White with more answers to big creatures, for playing Dad's Black-Green v5.",
       data=(b2_creatures, b2_spells, b2_side), lands=LANDS_B, note=NOTE_B2),
+ dict(id='dream-fra', title='Dream: Reality Fracture', file='dream-fra.dck', dream=True,
+      intro='The strongest Reality Fracture 40 as I judge it, ignoring what is in the collection.',
+      data=(df_creatures, df_spells, {}), lands=LANDS_DF, note='Cards not owned. Red-white. Curve: 2 spells at 1 mana, 15 at 2, 4 at 4, 2 at 6, with 17 lands. Not play-tested.'),
+ dict(id='dream-any', title='Dream: Any Magic card', file='dream-any.dck', dream=True,
+      intro='The most powerful 40 I can build from all of Magic, using the Vintage restricted list.',
+      data=(da_creatures, da_spells, {}), lands=LANDS_DA, note="Cards not owned. Wins with Thassa's Oracle and Demonic Consultation, Time Vault and Voltaic Key, or Tinker into Blightsteel Colossus. One copy of each restricted card. Not play-tested."),
  dict(id='wu', title='White-Blue', file='white-blue.dck',
       intro='Flyers, with two lock-down auras.',
       data=(wu_creatures, wu_spells, {}), lands=LANDS_WU, note='Curve: 2 spells at 1 mana, 9 at 2, 7 at 3, 5 at 4 or more, with 17 lands. 18 creatures. Weak spot: few big ground creatures; wins in the air.'),
