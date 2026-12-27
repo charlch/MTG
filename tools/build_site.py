@@ -133,8 +133,7 @@ def render(o, d):
     cr, sp, sd = d['data']
     main_cards = [c for g in (cr, sp) for cs in g.values() for c in cs]
     # normally 23 spells + 17 lands; a person with too few playable cards may run 22 + 18
-    # dream decks (cards nobody owns) may use any land count, e.g. ones full of mana artifacts
-    assert d.get('dream') or len(main_cards) in (22, 23), (o, d['id'], len(main_cards))
+    assert len(main_cards) in (22, 23), (o, d['id'], len(main_cards))
     curve = {}
     for c in main_cards:
         m = min(mv(c['cost']), 7); curve[m] = curve.get(m, 0) + 1
